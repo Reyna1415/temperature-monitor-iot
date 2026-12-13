@@ -1,6 +1,6 @@
 # Temperature Monitoring System
 
-*(Leer en [Español](README-es.md))*
+*(Leer en [Español](README-es.MD))*
 
 Low-cost embedded system for monitoring temperature, featuring local visualization (LCD), wireless transmission over 433 MHz RF, and data publishing to a web page via ESP8266.
 
